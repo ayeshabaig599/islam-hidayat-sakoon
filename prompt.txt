@@ -1,0 +1,95 @@
+You are a pro-level web designer, developer, SEO expert, and UI/UX designer. Your task is to create a **premium, spiritual, ultra-modern Islamic website** named "Islam Hidayat Sakoon" with **soft pastel aesthetics, interactive features, and immersive UX**, deployable on **Vercel**. Follow these instructions exactly:
+
+---
+
+1️⃣ **Theme & Visual Design**
+- **Colors:** Soft pastels — gentle peach, light lilac, cream, sky blue, soft pink. Calming, elegant, spiritual.
+- **Typography:**
+    - Headings: Elegant serif (Playfair Display, Cormorant)
+    - Body: Clean sans-serif (Inter, Poppins)
+    - Arabic calligraphy for Quran, Ayat, and Allah's names sections
+- **Background:** Subtle animated patterns or soft blurred gradients
+- **Animations:** Smooth fade-in, parallax scroll, hover micro-interactions on buttons
+
+---
+
+2️⃣ **Hero Section**
+- Visual: Soft pastel gradient + crescent moon + subtle calligraphy
+- Text: Inspirational Islamic welcome line: 
+    "Welcome to Islam Hidayat Sakoon — a gift of ongoing reward (Sadaqa-e-Jariya)"
+- Background Audio: Soft nasheed or Allah’s names recitation (auto-play muted)
+- CTA Buttons: "Generate Hadith", "Submit Dua"
+
+---
+
+3️⃣ **Hadith / Ayat Generator**
+- Feature: Button generates a Hadith or Quranic Ayat dynamically with reference
+- Design: Pastel card with gentle shadow, smooth fade-in animation
+- Content: 
+    - Arabic text
+    - English translation
+    - Reference (Sahih Bukhari / Surah & Ayat number)
+- Optional: Share / copy functionality
+
+---
+
+4️⃣ **Good Deeds / Daily Motivation**
+- Feature: Soft pastel card displays:
+    - Today’s good deed / reflection
+    - Optional: User selects mood → AI logic generates Islamic motivational line (Ayat, Hadith, Dua)
+- UX: Card flip or smooth fade animation
+- Example: Mood “Feeling low” → shows “Indeed, Allah is with the patient.” + reference
+
+---
+
+5️⃣ **Allah’s Names Section**
+- Interactive grid of 99 names
+- Click a name → opens modal:
+    - Arabic name
+    - English & Urdu translation
+    - Short explanation
+- Design: Pastel circular buttons, hover glow, smooth pop-up modal animation
+
+---
+
+6️⃣ **Dua Wall / Submission**
+- Feature: Users submit dua for the recipient
+- Input: Name, Email, Dua, Optional mood/occasion
+- Button: "Submit Dua" with hover animation
+- Confirmation: Card flips → "Dua sent successfully"
+- Backend: Email API (SendGrid / SMTP) to receive submissions
+- UX: Smooth transitions, mobile-friendly
+
+---
+
+7️⃣ **Background Audio / Nasheed**
+- Auto-play soft Islamic nasheed or Allah’s names recitation
+- Controls: Play/Pause / Volume
+- Subtle fade-in/fade-out effect on scroll
+
+---
+
+8️⃣ **SEO & Performance**
+- Alt tags for visuals, proper H1/H2 hierarchy
+- Meta description optimized: spiritual, gift, Sadaqa-e-Jariya keywords
+- Schema.org for quotes, duas, and articles
+- Performance: Lazy loading, minified CSS/JS, lightweight smooth animations
+
+---
+
+9️⃣ **High-Level UI/UX**
+- One-page scrolling layout with soft gradient-separated sections
+- Floating pastel CTA buttons
+- Fully responsive & mobile-first
+- Accessibility: good contrast, readable fonts, keyboard navigable
+- Elegant micro-interactions: hover, fade, parallax
+
+---
+
+🔹 **Result:** 
+Create a premium, interactive, spiritual website that:
+- Provides ongoing reward (Sadaqa-e-Jariya)
+- Motivates spiritually daily
+- Includes Hadith, Ayat, Allah’s Names, Good Deeds, Dua Wall
+- Looks soft, elegant, calming, and ultra-modern
+- Fully deployable on Vercel with Next.js + Tailwind CSS
